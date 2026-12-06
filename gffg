@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "join_telegram": "https://t.me/YourChannel",
+    "admin_id": "https://t.me/YourAdmin",
+    "activation_enabled": true
+  },
+  "devices": [
+    {
+      "device_id": "a1b2c3d4e5f67890",
+      "key": "PREM-7K9A-M4Q2-X8Z1",
+      "active": true,
+      "expirydate": "2026-12-31",
+      "redirect": false,
+      "redirect_link": ""
+    },
+    {
+      "device_id": "1122334455667788",
+      "key": "PREM-3B8C-N9P4-W2Y6",
+      "active": true,
+      "expirydate": "2026-08-15",
+      "redirect": true,
+      "redirect_link": "https://example.com/update"
+    }
+  ]
+}
